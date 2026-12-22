@@ -6,6 +6,7 @@ Last updated: 2026-11-09
 
 - Home: https://madebyahila.com/
 - Work page: https://madebyahila.com/work.html
+- Pricing: https://madebyahila.com/pricing.html
 - Email: ahilapil.26@gmail.com
 - Motion work (YouTube): https://www.youtube.com/@ahilapillai7001
 - LinkedIn: https://www.linkedin.com/in/ahilapillai
@@ -15,6 +16,10 @@ Last updated: 2026-11-09
 - LeafSort: https://www.leafsort.com/
 - Manuscript Formatter: https://frontend-six-snowy-38.vercel.app/
 - Go Local: https://golocal-vietnam.bushy-bowl-8704.chatgpt.site/
+
+## Pricing
+- Basic: landing page design, a 3-month plan billed $230 USD every 15 days (6 payments). Wireframes to high-fidelity desktop and mobile designs, with updates and revisions throughout, plus Figma source files.
+- Custom: pay what you want (minimum $50 USD) for custom scope, agreed by email before work starts.
 
 ## Services
 - Product and app design (web apps, dashboards, mobile apps)
