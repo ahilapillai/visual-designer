@@ -40,7 +40,7 @@
 <meta name="twitter:title" content="Pricing — Ahila Pillai, Product &amp; Visual Designer">
 <meta name="twitter:description" content="Pricing for design work by Ahila Pillai: a Basic 3-month landing page design plan at $230 every 15 days, or a Custom plan where you choose the amount for your project scope.">
 <meta name="twitter:image" content="https://madebyahila.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://madebyahila.com/pricing.html#page","url":"https://madebyahila.com/pricing.html","name":"Pricing — Ahila Pillai","isPartOf":{"@id":"https://madebyahila.com/#website"},"about":{"@id":"https://madebyahila.com/#person"},"dateModified":"2026-12-22"},{"@type":"Service","@id":"https://madebyahila.com/pricing.html#basic","name":"Basic landing page design plan","serviceType":"Landing page design","provider":{"@id":"https://madebyahila.com/#person"},"areaServed":"Worldwide","description":"A 3-month landing page design plan: wireframes to high-fidelity desktop and mobile designs, with updates and revisions throughout, billed $230 every 15 days.","offers":{"@type":"Offer","price":"230","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"230","priceCurrency":"USD","billingDuration":"P15D","referenceQuantity":{"@type":"QuantitativeValue","value":"15","unitCode":"DAY"}},"url":"https://madebyahila.com/pricing.html#basic"}},{"@type":"Service","@id":"https://madebyahila.com/pricing.html#custom","name":"Custom design work","serviceType":"Product and visual design","provider":{"@id":"https://madebyahila.com/#person"},"areaServed":"Worldwide","description":"Custom-scope design work where the client chooses the amount; scope, timeline and deliverables are agreed by email before work starts.","offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":"50","priceCurrency":"USD"},"url":"https://madebyahila.com/pricing.html#custom"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://madebyahila.com/pricing.html#page","url":"https://madebyahila.com/pricing.html","name":"Pricing — Ahila Pillai","isPartOf":{"@id":"https://madebyahila.com/#website"},"about":{"@id":"https://madebyahila.com/#person"},"dateModified":"2026-12-22"},{"@type":"Service","@id":"https://madebyahila.com/pricing.html#basic","name":"Basic landing page design plan","serviceType":"Landing page design","provider":{"@id":"https://madebyahila.com/#person"},"areaServed":"Worldwide","description":"A 3-month landing page design plan: wireframes to high-fidelity desktop and mobile designs, with updates and revisions throughout, billed $230 every 15 days.","offers":{"@type":"Offer","price":"230","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"230","priceCurrency":"USD","billingDuration":"P15D","referenceQuantity":{"@type":"QuantitativeValue","value":"15","unitCode":"DAY"}},"url":"https://madebyahila.com/pricing.html#basic"}},{"@type":"Service","@id":"https://madebyahila.com/pricing.html#custom","name":"Custom design work","serviceType":"Product and visual design","provider":{"@id":"https://madebyahila.com/#person"},"areaServed":"Worldwide","description":"Custom-scope design work where the client chooses the amount; scope, timeline and deliverables are agreed by email before work starts.","offers":{"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","minPrice":"450","priceCurrency":"USD"},"url":"https://madebyahila.com/pricing.html#custom"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -374,8 +374,8 @@ footer.sunset .foot-bottom small{color:var(--mute);font-size:13px}
       </ul>
       <div class="plan-foot">
         <label class="field" for="customAmt">Your amount</label>
-        <div class="money"><b>$</b><input id="customAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="500" aria-describedby="customHint"><small>USD</small></div>
-        <p class="hint" id="customHint">Minimum $50.</p>
+        <div class="money"><b>$</b><input id="customAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="600" aria-describedby="customHint"><small>USD</small></div>
+        <p class="hint" id="customHint">Minimum $450.</p>
         <a class="buy" id="buyCustom" href="#custom" aria-disabled="true">Enter an amount</a>
       </div>
     </article>
@@ -406,9 +406,9 @@ footer.sunset .foot-bottom small{color:var(--mute);font-size:13px}
 <script>
 (function(){
   /* Dodo Payments product IDs: paste them here once the products exist in Dodo.
-     Basic = subscription product, $230 every 15 days, 3 months. Custom = a "Pay What You Want" product (USD, minimum $50). */
+     Basic = subscription product, $230 every 15 days, 3 months. Custom = a "Pay What You Want" product (USD, minimum $450). */
   var DODO={ basic:'', custom:'' };
-  var MIN=50, BACK='https://madebyahila.com/pricing.html';
+  var MIN=450, BACK='https://madebyahila.com/pricing.html';
   var MAIL='mailto:hi@madebyahila.com';
   function checkout(id,amount){
     var u='https://checkout.dodopayments.com/buy/'+id+'?quantity=1&redirect_url='+encodeURIComponent(BACK);

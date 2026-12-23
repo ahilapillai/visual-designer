@@ -19,7 +19,7 @@ Last updated: 2026-11-09
 
 ## Pricing
 - Basic: landing page design, a 3-month plan billed $230 USD every 15 days (6 payments). Wireframes to high-fidelity desktop and mobile designs, with updates and revisions throughout, plus Figma source files.
-- Custom: pay what you want (minimum $50 USD) for custom scope, agreed by email before work starts.
+- Custom: pay what you want (minimum $450 USD) for custom scope, agreed by email before work starts.
 
 ## Services
 - Product and app design (web apps, dashboards, mobile apps)
