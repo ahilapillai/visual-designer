@@ -405,13 +405,17 @@ footer.sunset .foot-bottom small{color:var(--mute);font-size:13px}
 
 <script>
 (function(){
-  /* Dodo Payments product IDs: paste them here once the products exist in Dodo.
-     Basic = subscription product, $230 every 15 days, 3 months. Custom = a "Pay What You Want" product (USD, minimum $450). */
-  var DODO={ basic:'', custom:'' };
+  /* Dodo checkout links (from Products > Share > Copy payment link). Test mode for now:
+     swap these for the live links after Dodo approves the account.
+     basic = $230 every 15 days subscription. custom = Pay What You Want, USD, $450 minimum. */
+  var DODO={
+    basic:'',
+    custom:'https://test.checkout.dodopayments.com/buy/pdt_0NugI9oROWMk3oin6woN9'
+  };
   var MIN=450, BACK='https://madebyahila.com/pricing.html';
   var MAIL='mailto:hi@madebyahila.com';
-  function checkout(id,amount){
-    var u='https://checkout.dodopayments.com/buy/'+id+'?quantity=1&redirect_url='+encodeURIComponent(BACK);
+  function checkout(link,amount){
+    var u=link+(link.indexOf('?')>-1?'&':'?')+'quantity=1&redirect_url='+encodeURIComponent(BACK);
     if(amount) u+='&paymentAmount='+amount;
     return u;
   }
